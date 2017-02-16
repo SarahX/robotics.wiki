@@ -1,4 +1,4 @@
-`#pragma config(Motor,  port1,           FL,            tmotorVex393_HBridge, openLoop, driveLeft)
+#pragma config(Motor,  port1,           FL,            tmotorVex393_HBridge, openLoop, driveLeft)
 #pragma config(Motor,  port2,           Wrist,         tmotorVex393_MC29, openLoop)
 #pragma config(Motor,  port3,           Arm,           tmotorVex393_MC29, openLoop)
 #pragma config(Motor,  port4,           Arm2,          tmotorVex393_MC29, openLoop, reversed)
